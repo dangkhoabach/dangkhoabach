@@ -24,7 +24,7 @@ Eight native Swift apps, open source under MIT, with signed auto-updates. [Downl
   <tr>
     <td align="center"><a href="https://github.com/dangkhoabach/SourceDeck"><img src="icons/sourcedeck.png" width="64" alt="SourceDeck icon"><br><b>SourceDeck</b></a><br><sub>A Git client with a secret check before every commit</sub></td>
     <td align="center"><a href="https://github.com/dangkhoabach/KeyCellar"><img src="icons/keycellar.png" width="64" alt="KeyCellar icon"><br><b>KeyCellar</b></a><br><sub>An offline vault for API keys, sealed by the Secure Enclave</sub></td>
-    <td align="center"><a href="https://github.com/dangkhoabach/MediaCatch"><img src="icons/mediacatch.png" width="64" alt="MediaCatch icon"><br><b>MediaCatch</b></a><br><sub>Video and audio downloads, a yt-dlp front end</sub></td>
+    <td align="center"><a href="https://github.com/dangkhoabach/Fetchly"><img src="icons/fetchly.png" width="64" alt="Fetchly icon"><br><b>Fetchly</b></a><br><sub>A download manager: files, torrents and video</sub></td>
     <td align="center"><a href="https://github.com/dangkhoabach/FoldAway"><img src="icons/foldaway.png" width="64" alt="FoldAway icon"><br><b>FoldAway</b></a><br><sub>The screen folds away as you close the lid</sub></td>
   </tr>
 </table>
