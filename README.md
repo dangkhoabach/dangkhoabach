@@ -12,20 +12,23 @@
 
 ### macOS apps
 
-Eight native Swift apps, open source under MIT, with signed auto-updates. [Download →](https://apps.dangkhoabach.vn)
+Nine native Swift apps, open source under MIT, with signed auto-updates. [Download →](https://apps.dangkhoabach.vn)
 
 <table>
   <tr>
-    <td align="center" width="25%"><a href="https://github.com/dangkhoabach/EasyDock"><img src="icons/easydock.png" width="64" alt="EasyDock icon"><br><b>EasyDock</b></a><br><sub>Windows habits on the Mac: Dock, ⌘Tab, window snapping</sub></td>
-    <td align="center" width="25%"><a href="https://github.com/dangkhoabach/ScreenHelm"><img src="icons/screenhelm.png" width="64" alt="ScreenHelm icon"><br><b>ScreenHelm</b></a><br><sub>Every display in one place: DDC brightness, HiDPI, XDR</sub></td>
-    <td align="center" width="25%"><a href="https://github.com/dangkhoabach/ExeHarbor"><img src="icons/exeharbor.png" width="64" alt="ExeHarbor icon"><br><b>ExeHarbor</b></a><br><sub>Windows programs on Apple silicon, each a Mac app</sub></td>
-    <td align="center" width="25%"><a href="https://github.com/dangkhoabach/SignalBar"><img src="icons/signalbar.png" width="64" alt="SignalBar icon"><br><b>SignalBar</b></a><br><sub>Uptime, SSL, domains, servers and network from the menu bar</sub></td>
+    <td align="center" width="33%"><a href="https://github.com/dangkhoabach/EasyDock"><img src="icons/easydock.png" width="64" alt="EasyDock icon"><br><b>EasyDock</b></a><br><sub>Windows habits on the Mac: Dock, ⌘Tab, window snapping</sub></td>
+    <td align="center" width="33%"><a href="https://github.com/dangkhoabach/ScreenHelm"><img src="icons/screenhelm.png" width="64" alt="ScreenHelm icon"><br><b>ScreenHelm</b></a><br><sub>Every display in one place: DDC brightness, HiDPI, XDR</sub></td>
+    <td align="center" width="33%"><a href="https://github.com/dangkhoabach/ExeHarbor"><img src="icons/exeharbor.png" width="64" alt="ExeHarbor icon"><br><b>ExeHarbor</b></a><br><sub>Windows programs on Apple silicon, each a Mac app</sub></td>
   </tr>
   <tr>
+    <td align="center"><a href="https://github.com/dangkhoabach/SignalBar"><img src="icons/signalbar.png" width="64" alt="SignalBar icon"><br><b>SignalBar</b></a><br><sub>Uptime, SSL, domains, servers and network from the menu bar</sub></td>
     <td align="center"><a href="https://github.com/dangkhoabach/SourceDeck"><img src="icons/sourcedeck.png" width="64" alt="SourceDeck icon"><br><b>SourceDeck</b></a><br><sub>A Git client with a secret check before every commit</sub></td>
     <td align="center"><a href="https://github.com/dangkhoabach/KeyCellar"><img src="icons/keycellar.png" width="64" alt="KeyCellar icon"><br><b>KeyCellar</b></a><br><sub>An offline vault for API keys, sealed by the Secure Enclave</sub></td>
+  </tr>
+  <tr>
     <td align="center"><a href="https://github.com/dangkhoabach/Fetchly"><img src="icons/fetchly.png" width="64" alt="Fetchly icon"><br><b>Fetchly</b></a><br><sub>A download manager: files, torrents and video</sub></td>
     <td align="center"><a href="https://github.com/dangkhoabach/FoldAway"><img src="icons/foldaway.png" width="64" alt="FoldAway icon"><br><b>FoldAway</b></a><br><sub>The screen folds away as you close the lid</sub></td>
+    <td align="center"><a href="https://github.com/dangkhoabach/CleanAway"><img src="icons/cleanaway.png" width="64" alt="CleanAway icon"><br><b>CleanAway</b></a><br><sub>Free up space safely: junk, old builds, app leftovers</sub></td>
   </tr>
 </table>
 
