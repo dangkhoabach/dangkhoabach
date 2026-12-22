@@ -34,12 +34,12 @@ Nine native Swift apps, open source under MIT, with signed auto-updates. [Downlo
 
 <table>
   <tr>
-    <td width="50%"><a href="https://github.com/dangkhoabach/EasyDock"><img src="https://apps.dangkhoabach.vn/showcase/easydock/system-112-dark.webp" alt="EasyDock: system stats"></a></td>
-    <td width="50%"><a href="https://github.com/dangkhoabach/ScreenHelm"><img src="https://apps.dangkhoabach.vn/showcase/screenhelm/display-dark.webp" alt="ScreenHelm: display settings"></a></td>
+    <td width="50%"><a href="https://github.com/dangkhoabach/EasyDock"><img src="https://apps.dangkhoabach.vn/showcase/easydock/system-200-dark.webp" alt="EasyDock: system stats"></a></td>
+    <td width="50%"><a href="https://github.com/dangkhoabach/ScreenHelm"><img src="https://apps.dangkhoabach.vn/showcase/screenhelm/display-200-dark.webp" alt="ScreenHelm: display settings"></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://github.com/dangkhoabach/ExeHarbor"><img src="https://apps.dangkhoabach.vn/showcase/exeharbor/programs-dark.webp" alt="ExeHarbor: Windows programs"></a></td>
-    <td width="50%"><a href="https://github.com/dangkhoabach/SignalBar"><img src="https://apps.dangkhoabach.vn/showcase/dkb-monitor/tools-dark.webp" alt="SignalBar: network tools"></a></td>
+    <td width="50%"><a href="https://github.com/dangkhoabach/ExeHarbor"><img src="https://apps.dangkhoabach.vn/showcase/exeharbor/programs-200-dark.webp" alt="ExeHarbor: Windows programs"></a></td>
+    <td width="50%"><a href="https://github.com/dangkhoabach/SignalBar"><img src="https://apps.dangkhoabach.vn/showcase/signalbar/tools-300-dark.webp" alt="SignalBar: network tools"></a></td>
   </tr>
 </table>
 
