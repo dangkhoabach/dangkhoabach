@@ -35,7 +35,7 @@ Twelve native Swift apps, open source under MIT, with signed auto-updates. [Down
 
 <table>
   <tr>
-    <td width="50%"><a href="https://github.com/dangkhoabach/EasyDock"><img src="https://apps.dangkhoabach.vn/showcase/easydock/system-202-dark.webp" alt="EasyDock: system stats"></a></td>
+    <td width="50%"><a href="https://github.com/dangkhoabach/EasyDock"><img src="https://apps.dangkhoabach.vn/showcase/easydock/system-220-dark.webp" alt="EasyDock: system stats"></a></td>
     <td width="50%"><a href="https://github.com/dangkhoabach/ScreenHelm"><img src="https://apps.dangkhoabach.vn/showcase/screenhelm/display-200-dark.webp" alt="ScreenHelm: display settings"></a></td>
   </tr>
   <tr>
