@@ -44,7 +44,7 @@ Thirteen native Swift apps, open source under MIT, with signed auto-updates. [Do
     <td width="50%"><a href="https://github.com/dangkhoabach/BucketValet"><img src="https://apps.dangkhoabach.vn/showcase/bucketvalet/folder-100-dark.webp" alt="BucketValet: a folder of a bucket"></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://github.com/dangkhoabach/PageBay"><img src="https://apps.dangkhoabach.vn/showcase/pagebay/pages-100-dark.webp" alt="PageBay: pages of a PDF"></a></td>
+    <td width="50%"><a href="https://github.com/dangkhoabach/PageBay"><img src="https://apps.dangkhoabach.vn/showcase/pagebay/read-110-dark.webp" alt="PageBay: a PDF being read, with notes"></a></td>
     <td width="50%"><a href="https://github.com/dangkhoabach/FormatChef"><img src="https://apps.dangkhoabach.vn/showcase/formatchef/presets-100-dark.webp" alt="FormatChef: presets"></a></td>
   </tr>
 </table>
