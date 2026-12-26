@@ -41,7 +41,7 @@ Thirteen native Swift apps, open source under MIT, with signed auto-updates. [Do
   </tr>
   <tr>
     <td width="50%"><a href="https://github.com/dangkhoabach/ExeHarbor"><img src="https://apps.dangkhoabach.vn/showcase/exeharbor/programs-200-dark.webp" alt="ExeHarbor: Windows programs"></a></td>
-    <td width="50%"><a href="https://github.com/dangkhoabach/SignalBar"><img src="https://apps.dangkhoabach.vn/showcase/signalbar/tools-300-dark.webp" alt="SignalBar: network tools"></a></td>
+    <td width="50%"><a href="https://github.com/dangkhoabach/BucketValet"><img src="https://apps.dangkhoabach.vn/showcase/bucketvalet/folder-100-dark.webp" alt="BucketValet: a folder of a bucket"></a></td>
   </tr>
   <tr>
     <td width="50%"><a href="https://github.com/dangkhoabach/PageBay"><img src="https://apps.dangkhoabach.vn/showcase/pagebay/pages-100-dark.webp" alt="PageBay: pages of a PDF"></a></td>
