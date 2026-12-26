@@ -12,16 +12,17 @@
 
 ### macOS apps
 
-Twelve native Swift apps, open source under MIT, with signed auto-updates. [Download →](https://apps.dangkhoabach.vn)
+Thirteen native Swift apps, open source under MIT, with signed auto-updates. [Download →](https://apps.dangkhoabach.vn)
 
 <table>
   <tr>
-    <td align="center" valign="top" width="16%"><a href="https://github.com/dangkhoabach/VieTyper"><img src="icons/vietyper.png" width="64" alt="VieTyper icon"><br><b>VieTyper</b></a><br><sub>Vietnamese typing with no Accessibility permission</sub></td>
-    <td align="center" valign="top" width="16%"><a href="https://github.com/dangkhoabach/PageBay"><img src="icons/pagebay.png" width="64" alt="PageBay icon"><br><b>PageBay</b></a><br><sub>Everyday PDF tools: merge, split, compress, searchable scans</sub></td>
-    <td align="center" valign="top" width="16%"><a href="https://github.com/dangkhoabach/FormatChef"><img src="icons/formatchef.png" width="64" alt="FormatChef icon"><br><b>FormatChef</b></a><br><sub>Convert video, sound and pictures, with a queue</sub></td>
-    <td align="center" valign="top" width="16%"><a href="https://github.com/dangkhoabach/EasyDock"><img src="icons/easydock.png" width="64" alt="EasyDock icon"><br><b>EasyDock</b></a><br><sub>Windows habits on the Mac: Dock, ⌘Tab, window snapping</sub></td>
-    <td align="center" valign="top" width="16%"><a href="https://github.com/dangkhoabach/ScreenHelm"><img src="icons/screenhelm.png" width="64" alt="ScreenHelm icon"><br><b>ScreenHelm</b></a><br><sub>Every display in one place: DDC brightness, HiDPI, XDR</sub></td>
-    <td align="center" valign="top" width="16%"><a href="https://github.com/dangkhoabach/ExeHarbor"><img src="icons/exeharbor.png" width="64" alt="ExeHarbor icon"><br><b>ExeHarbor</b></a><br><sub>Windows programs on Apple silicon, each a Mac app</sub></td>
+    <td align="center" valign="top" width="14%"><a href="https://github.com/dangkhoabach/VieTyper"><img src="icons/vietyper.png" width="64" alt="VieTyper icon"><br><b>VieTyper</b></a><br><sub>Vietnamese typing with no Accessibility permission</sub></td>
+    <td align="center" valign="top" width="14%"><a href="https://github.com/dangkhoabach/PageBay"><img src="icons/pagebay.png" width="64" alt="PageBay icon"><br><b>PageBay</b></a><br><sub>Everyday PDF tools: merge, split, compress, searchable scans</sub></td>
+    <td align="center" valign="top" width="14%"><a href="https://github.com/dangkhoabach/FormatChef"><img src="icons/formatchef.png" width="64" alt="FormatChef icon"><br><b>FormatChef</b></a><br><sub>Convert video, sound and pictures, with a queue</sub></td>
+    <td align="center" valign="top" width="14%"><a href="https://github.com/dangkhoabach/BucketValet"><img src="icons/bucketvalet.png" width="64" alt="BucketValet icon"><br><b>BucketValet</b></a><br><sub>Cloudflare R2 and S3 buckets: upload, share links, set headers</sub></td>
+    <td align="center" valign="top" width="14%"><a href="https://github.com/dangkhoabach/EasyDock"><img src="icons/easydock.png" width="64" alt="EasyDock icon"><br><b>EasyDock</b></a><br><sub>Windows habits on the Mac: Dock, ⌘Tab, window snapping</sub></td>
+    <td align="center" valign="top" width="14%"><a href="https://github.com/dangkhoabach/ScreenHelm"><img src="icons/screenhelm.png" width="64" alt="ScreenHelm icon"><br><b>ScreenHelm</b></a><br><sub>Every display in one place: DDC brightness, HiDPI, XDR</sub></td>
+    <td align="center" valign="top" width="14%"><a href="https://github.com/dangkhoabach/ExeHarbor"><img src="icons/exeharbor.png" width="64" alt="ExeHarbor icon"><br><b>ExeHarbor</b></a><br><sub>Windows programs on Apple silicon, each a Mac app</sub></td>
   </tr>
   <tr>
     <td align="center" valign="top"><a href="https://github.com/dangkhoabach/SignalBar"><img src="icons/signalbar.png" width="64" alt="SignalBar icon"><br><b>SignalBar</b></a><br><sub>Uptime, SSL, domains, servers and network from the menu bar</sub></td>
